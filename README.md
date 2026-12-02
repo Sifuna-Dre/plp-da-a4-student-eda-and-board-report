@@ -18,11 +18,32 @@ Explore student performance data to identify patterns associated with academic o
 - Mathematics, English and Science scores
 
 ## Five Key EDA Insights
-1. Attendance rate is an important variable to examine when understanding differences in student average scores.
-2. Study hours provide another useful measure for exploring the relationship between learning effort and academic performance.
-3. Comparing public and private schools helps identify differences in average student outcomes.
-4. County-level comparisons reveal geographical variation that may require further investigation.
-5. Performance bands help identify students who may need additional academic support.
+
+1. **Overall student performance:** The average student score was 72.01. Of 1,200 students, 672 (56%) were in the Meeting band, 429 (35.75%) were Exceeding, and 99 (8.25%) were At Risk.
+
+2. **Study hours and academic performance:** Study hours had a strong positive correlation with average scores (r = 0.704), compared with attendance rate (r = 0.359). This indicates a stronger linear association between study hours and scores in this generated dataset.
+
+3. **Study-hours trend:** The fitted regression line had a slope of 2.117 score points per additional study hour and an R-squared of 0.495. Study hours explain approximately 49.5% of the variation in average scores under this linear model.
+
+4. **County performance differences:** Kisumu recorded the highest average score (73.07), while Turkana recorded the lowest (70.97), a difference of 2.10 points.
+
+5. **School-type comparisons:** Private schools had higher average scores than public schools across all attendance bands and study-hour quartiles. For example, in the high-attendance band, the averages were 78.99 for private schools and 73.96 for public schools.
+
+## Recommendations
+
+- Investigate the needs of the 99 students in the At Risk category and develop targeted academic support.
+- Encourage structured study habits and monitor their relationship with academic performance.
+- Investigate factors contributing to county-level differences, particularly in Turkana.
+- Examine differences between public and private schools before making resource-allocation decisions.
+- Use attendance and study-hour segmentation to guide targeted interventions.
+
+## Limitations
+
+- The dataset is generated and does not represent verified real-world student records.
+- Correlation does not prove causation.
+- The regression model is linear and may not capture more complex relationships.
+- County and school-type averages may conceal individual differences.
+- Further investigation using real student records is required before making actual budgeting decisions.
 
 ## Analysis Performed
 - Dataset structure and data quality checks
